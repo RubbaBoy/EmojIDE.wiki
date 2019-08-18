@@ -1,4 +1,4 @@
-One design problem encountered during the creation of EmojIDE was the fact that Discord servers can only have 50 emojis for free. The way the IDE circumvents this, is by adding more servers to the equation. Bots, unlike users without Discord's paid plan, can use emojis from any server they are in. Bots can only create servers themselves if they are in less than 10 servers themselves, so this responsibility relies on the bot host.
+One design problem encountered during the creation of EmojIDE was the fact that Discord servers can only have 50 emojis for free. The way the IDE circumvents this, is by adding more servers to the equation. Bots, unlike users without Discord's paid plan, can use emojis from any server they are in. Bots can only create servers themselves if they are in less than 10 servers themselves, so this responsibility relies on the bot host. There is no limit currently on Discord servers that a single user can create, which is a bit reason the bot can be expanded so easily.
 
 # Emoji Groups
 
