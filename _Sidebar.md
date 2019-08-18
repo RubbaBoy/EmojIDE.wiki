@@ -6,3 +6,4 @@
 ## Explanation
 
 - [Emoji Distribution](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-Distribution)
+
