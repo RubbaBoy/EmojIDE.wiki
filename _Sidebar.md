@@ -6,4 +6,5 @@
 ## Explanation
 
 - [Emoji Distribution](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-Distribution)
+- [Emoji IO](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-IO)
 
