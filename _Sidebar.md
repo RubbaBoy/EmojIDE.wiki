@@ -1,1 +1,2 @@
-Test other sidebar
+[Setup](https://github.com/RubbaBoy/EmojIDE/wiki/Setup)
+
