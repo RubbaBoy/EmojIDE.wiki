@@ -1,10 +1,21 @@
-<p>
-<span style="font-size: 1.4em;">Basic</span><br>
+<h2>
+<span>Basic</span><br>
    ├ <a href="https://github.com/RubbaBoy/EmojIDE/wiki/Setup">Setup</a><br>
    └ <a href="https://github.com/RubbaBoy/EmojIDE/wiki/Usage">Usage</a>
-</p>
+</h2>
 
-<p>
-<span style="font-size: 1.4em;">Explanation</span><br>
-   ├ <a href="https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-Distribution">Emoji Distribution</a>
-</p>
+<h2>
+<span>Explanation</span><br>
+   └ <a href="https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-Distribution">Emoji Distribution</a>
+</h2>
+
+
+
+## Basic
+
+- [Setup](#)
+- [Usage](#)
+
+## Explanation
+
+- [Emoji Distribution](#)
