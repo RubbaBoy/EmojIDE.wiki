@@ -10,4 +10,5 @@
 - [Emoji Distribution](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-Distribution)
 - [Emoji IO](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-IO)
 - [Render Engine](https://github.com/RubbaBoy/EmojIDE/wiki/Render-Engine)
+- [Fonts](https://github.com/RubbaBoy/EmojIDE/wiki/Fonts)
 
