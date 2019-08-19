@@ -42,6 +42,16 @@ Any other query parameters are passed to the internal API, via the [WebCallbackH
 
 Returns a boolean, if the web mockup has been modified, requiring the browser to reload itself. Only used when the Displayer implementation is set to [MockupWebpageDisplayer](http://docs.xn--is8hfy.ws/com/uddernetworks/emojide/gui/components/MockupWebpageDisplayer.html).
 
+## Keyboard
+
+Since the Keyboard is such a prominent part of the IDE, here's a cool section for it. Below is an image of the keyboard for reference.
+
+![IntelliJ Theme Welcome](screenshots/keyboard.png)
+
+The keyboard consists of 10 inline fields 2 on each row. This is due to Discord's heavy length limitations of fields, and despite the short emoji names, links for each one still take up a lot of length. Any blank space is provided by the `:transparent: ` emoji, as they would be misaligned if each field did not have exactly 9 emojis in it. When you click a button, your browser will open a tab that sends a request to the bot of the key code (See the `/e` endpoint above for key naming), and then closes the tab. The IDE then responds properly to the value.
+
+When something like the Control key is pressed, the keyboard is edited to have a background on the key for a few seconds, changing the keyboard's state. During this changed state, it will assume all following keys are meant to be a key combination. This holds true with the logic of the Shift key as well, but assuming all keys should be turned to their "shifted" counterparts (Capital letters, and special symbols for others).
+
 # Using Emoji IO Yourself
 
 If you feel like implementing something with IO yourself, it's pretty easy unless you're a dumbass.

@@ -8,7 +8,7 @@ You can then start the IDE via `!ide start`. To stop the, `!ide stop` can be run
 
 Once the IDE is started, it will start to be rendered in the IDE channel. This can take a while, but most subsequent modifications of the window won't take this long. The following is what you should see after starting the IDE:
 
-![IntelliJ Theme Welcome](screenshots/intellij_welcome.png)
+![IntelliJ Theme Welcome](screenshots/default_welcome.png)
 
 ## Keyboard
 
