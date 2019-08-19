@@ -1,3 +1,5 @@
+[Home](https://github.com/RubbaBoy/EmojIDE/wiki)
+
 ## Basic
 
 - [Setup](https://github.com/RubbaBoy/EmojIDE/wiki/Setup)
@@ -7,4 +9,5 @@
 
 - [Emoji Distribution](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-Distribution)
 - [Emoji IO](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-IO)
+- [Render Engine](https://github.com/RubbaBoy/EmojIDE/wiki/Render-Engine)
 
