@@ -3,6 +3,7 @@
 - [Home](https://github.com/RubbaBoy/EmojIDE/wiki)
 - [Setup](Setup)
 - [Usage](Usage)
+- [Commands](Commands)
 
 ## Explanation
 

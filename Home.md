@@ -2,9 +2,9 @@ This is the EmojIDE wiki. Here you will find out how to set up the IDE, how it w
 
 Here's a screenshot of the IDE with the IntelliJ theme, and then the Default theme in the default welcome tab:
 
-![IntelliJ Theme Welcome](screenshots/intellij_welcome.png)
+[![IntelliJ Theme Welcome](screenshots/intellij_welcome.png)](screenshots/intellij_welcome.png)
 
-![IntelliJ Theme Welcome](screenshots/default_welcome.png)
+[![IntelliJ Theme Welcome](screenshots/default_welcome.png)](screenshots/default_welcome.png)
 
 The following are the features of the IDE, with links to pages about each one:
 
