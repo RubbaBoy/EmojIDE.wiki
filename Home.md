@@ -1,4 +1,4 @@
-This is the EmojIDE wiki. Here you will find out how to set up the IDE, how it works specifically, and different internal components you can use, and how to expand upon it. Check the sidebar for any links not below.
+This is the EmojIDE wiki. If you would like the Javadocs, check out [this](https://docs.xn--is8hfy.ws). Here you will find out how to set up the IDE, how it works specifically, and different internal components you can use, and how to expand upon it. Check the sidebar for any links not below.
 
 Here's a screenshot of the IDE with the IntelliJ theme, and then the Default theme in the default welcome tab:
 
