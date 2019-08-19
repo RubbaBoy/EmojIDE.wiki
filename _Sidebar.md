@@ -11,6 +11,7 @@
 - [Emoji IO](Emoji-IO)
 - [Render Engine](Render-Engine)
 - [Fonts](Fonts)
+- [Theming](Theming)
 
 ## Components
 
@@ -23,4 +24,8 @@
 - [StaticTextFrame](StaticTextFrame)
 - [TextPromptFrame](TextPromptFrame)
 - [WelcomeFrame](WelcomeFrame)
+
+  ### Special
+
+  - [Enum List](Enum-List)
 
