@@ -15,8 +15,8 @@
 
 ## Components
 
-- [TabbedFrame](TabbedFrame)
 - [Components](Components)
+- [TabbedFrame](TabbedFrame)
 - [CustomRenderedContainerFrame](CustomRenderedContainerFrame)
 - [EditableDynamicTextFrame](EditableDynamicTextFrame)
 - [EditableStaticTextFrame](EditableStaticTextFrame)
