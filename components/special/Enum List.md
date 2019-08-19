@@ -1,6 +1,6 @@
 Enum lists are a very interactive piece of the IDE, though not actually part of the rendering of the IDE. They are a separate embeded message to select an enum (Or an item or any other collection) and save its ordinal in a config, while displaying the options and what are selected. A small demo of this feature is shown below.
 
-// TODO: Demo gif
+![Enum List Gif](/screenshots/enumlist.gif)
 
 ## Using It Yourself
 
