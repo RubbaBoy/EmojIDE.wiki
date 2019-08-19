@@ -12,7 +12,7 @@ Each font has a prefixing character to its emoji's name, Consolas being `""` and
 - `"t"` IntelliJ unselected tab
 - `"e"` IntelliJ selected tab
 - `"o"` Orange
-- `g` Green
+- `"g"` Green
 - `"b"` Blue
 - `"a"` Gray
 - `"l"` Light Gray

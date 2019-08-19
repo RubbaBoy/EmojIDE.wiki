@@ -2,13 +2,25 @@
 
 ## Basic
 
-- [Setup](https://github.com/RubbaBoy/EmojIDE/wiki/Setup)
-- [Usage](https://github.com/RubbaBoy/EmojIDE/wiki/Usage)
+- [Setup](Setup)
+- [Usage](Usage)
 
 ## Explanation
 
-- [Emoji Distribution](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-Distribution)
-- [Emoji IO](https://github.com/RubbaBoy/EmojIDE/wiki/Emoji-IO)
-- [Render Engine](https://github.com/RubbaBoy/EmojIDE/wiki/Render-Engine)
-- [Fonts](https://github.com/RubbaBoy/EmojIDE/wiki/Fonts)
+- [Emoji Distribution](Emoji-Distribution)
+- [Emoji IO](Emoji-IO)
+- [Render Engine](Render-Engine)
+- [Fonts](Fonts)
+
+## Components
+
+- [Components](Components)
+- [CustomRenderedContainerFrame](CustomRenderedContainerFrame)
+- [EditableDynamicTextFrame](EditableDynamicTextFrame)
+- [EditableStaticTextFrame](EditableStaticTextFrame)
+- [EmptyContainerFrame](EmptyContainerFrame)
+- [HighlightedTextFrame](HighlightedTextFrame)
+- [StaticTextFrame](StaticTextFrame)
+- [TextPromptFrame](TextPromptFrame)
+- [WelcomeFrame](WelcomeFrame)
 

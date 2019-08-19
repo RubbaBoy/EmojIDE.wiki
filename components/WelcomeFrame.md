@@ -1,0 +1,1 @@
+The [WelcomeFrame](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/WelcomeFrame.java) is a frame shown as a tab that simply displays the welcome info.

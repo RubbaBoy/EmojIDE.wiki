@@ -1,0 +1,1 @@
+The [TextPromptFrame](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/TextPromptFrame.java) is a frame that is a small box with a `Name:` label at the top, and that accepts input. The input can be used for anything.

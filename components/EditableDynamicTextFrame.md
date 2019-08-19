@@ -1,0 +1,2 @@
+The [EditableDynamicTextFrame](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/EditableDynamicTextFrame.java) is a frame that responds to key presses via thekeyboard, and can be scrolled up and down by the PgUp and PgDn keys, and also side to side by moving the cursor over there. This is meant for things like the text editor, as it can hold arbitrary amounts of data.
+
