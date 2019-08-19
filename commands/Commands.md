@@ -42,10 +42,10 @@ Commands are pretty important, clicking links executes them, blah blah yada yada
 
 **!emoji inspect [emoji name]** - Inspects an emoji by its name
 
-**cinspect [character]** - Shows all emojis for the given character
+**!emoji cinspect [character]** - Shows all emojis for the given character
 
-**rem [emoji name]** - Removes a single emoji that has been added by EmojIDE
+**!emoji rem [emoji name]** - Removes a single emoji that has been added by EmojIDE
 
-**grem [group name]** - Removes all emojis in a group seen by `!emoji info`
+**!emoji grem [group name]** - Removes all emojis in a group seen by `!emoji info`
 
-**crem [character]** - Removes all colors (And fonts) of a given character
+**!emoji crem [character]** - Removes all colors (And fonts) of a given character
