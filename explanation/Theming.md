@@ -1,11 +1,11 @@
 Teming is an important task within the IDE, as it allows for a customized UI without overriding anything else, as it is vastly expandable. Theming allows for the rendering of a Frame to be separated into another object, with all other logic being delegated to the primary Frame. An example of this is in the [TabbedFrame](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/tabbed/TabbedFrame.java) frame. It is in its own package, `com.uddernetworks.emojide.gui.tabbed`, and its file structure is the following:
 
-`.tabbed`
+`.tabbed`\
   ├[TabbedFrame](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/tabbed/TabbedFrame.java)\
   ├[TabbedFrameTheme](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/tabbed/TabbedFrameTheme.java)\
   ├[DefaultTabbedFrame](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/tabbed/DefaultTabbedFrame.java)\
   ├[IntelliJTabbedFrame](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/tabbed/IntelliJTabbedFrame.java)\
-  └[TabbedFrameConstants](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/tabbed/TabbedFrameConstants.java)\
+  └[TabbedFrameConstants](https://github.com/RubbaBoy/EmojIDE/blob/master/src/main/java/com/uddernetworks/emojide/gui/tabbed/TabbedFrameConstants.java)
 
 Here is what the above classes do:
 
