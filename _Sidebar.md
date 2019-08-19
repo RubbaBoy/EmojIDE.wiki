@@ -1,7 +1,6 @@
-[Home](https://github.com/RubbaBoy/EmojIDE/wiki)
-
 ## Basic
 
+- [Home](https://github.com/RubbaBoy/EmojIDE/wiki)
 - [Setup](Setup)
 - [Usage](Usage)
 
@@ -15,6 +14,7 @@
 
 ## Components
 
+- [TabbedFrame](TabbedFrame)
 - [Components](Components)
 - [CustomRenderedContainerFrame](CustomRenderedContainerFrame)
 - [EditableDynamicTextFrame](EditableDynamicTextFrame)
